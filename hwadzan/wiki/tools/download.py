@@ -23,7 +23,9 @@ EXCLUDED_AMTB_SERIES = {'02-039', '02-041', '25-156'}
 # so cap the download loop here instead of fetching known stubs.
 # WD19-036 re-probed 2026-12-01 after catalog grew 116 -> 120: real eps
 # 109-112 and 117-119 exist; 113-116 and 120 are alert stubs (see SKIP).
-VERIFIED_LAST_EPISODE = {'WD20-064': 800, 'WD29-003': 784, 'WD29-006': 210, 'WD19-036': 120}
+# 2026-12-14: catalog 120 -> 121, ep 0121 probed alert stub; cap 121, skip 121.
+# WD32-072 2026-12-14: catalog 218 -> 221; eps 0219-0220 real, 0221 alert stub.
+VERIFIED_LAST_EPISODE = {'WD20-064': 800, 'WD29-003': 784, 'WD29-006': 210, 'WD19-036': 121, 'WD32-072': 221}
 
 # Episodes verified empty on 2026-11-05 — do not re-download them on later
 # syncs. Alert stubs (128-byte script page): 55-217/0072, WD03-004/0001.
@@ -32,7 +34,8 @@ VERIFIED_LAST_EPISODE = {'WD20-064': 800, 'WD29-003': 784, 'WD29-006': 210, 'WD1
 # WD19-036/0113-0116, 0120: alert stubs, probed 2026-12-01.
 # 68-003/0010-0100: alert stubs, probed 2026-12-01 (only 0001-0009 real).
 # WD15-008/0143: alert stub, probed 2026-12-01.
-SKIP_EPISODES = {'55-217': {72}, 'WD03-004': {1}, '62-348': {2, 3, 4}, 'WD29-006': {163}, 'WD19-036': {113, 114, 115, 116, 120}, 'WD15-008': {143}, '68-003': set(range(10, 101))}
+# WD19-036/0121, WD32-072/0221: alert stubs, probed 2026-12-14.
+SKIP_EPISODES = {'55-217': {72}, 'WD03-004': {1}, '62-348': {2, 3, 4}, 'WD29-006': {163}, 'WD19-036': {113, 114, 115, 116, 120, 121}, 'WD15-008': {143}, '68-003': set(range(10, 101)), 'WD32-072': {221}}
 
 # Series the upstream catalog moved to a new topic (Nov 2026 catalog) —
 # the wiki keeps the original folder because the source pages, topic
