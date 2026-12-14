@@ -68,7 +68,7 @@
                 "titlealt": "普賢大士行願的啟示 閩南語",
                 "titlegbalt": "普贤大士行愿的启示 闽南语",
                 "topspeech": 0,
-                "all_hits": 1217,
+                "all_hits": 1219,
                 "subtable_id": 2065,
                 "CategoryNew_id": 45,
                 "mediaid": 332173,
@@ -112,7 +112,7 @@
                         "meta_value": "悟道和尚",
                         "parent_id": 2,
                         "isShow": 1,
-                        "rank": 23,
+                        "rank": 25,
                         "pivot": {
                             "subtable_id": 2065,
                             "subtabletag_id": 12
@@ -124,7 +124,7 @@
                         "meta_value": "2001~2010",
                         "parent_id": 1,
                         "isShow": 1,
-                        "rank": 17,
+                        "rank": 19,
                         "pivot": {
                             "subtable_id": 2065,
                             "subtabletag_id": 24
@@ -136,7 +136,7 @@
                         "meta_value": "臺灣",
                         "parent_id": 3,
                         "isShow": 1,
-                        "rank": 37,
+                        "rank": 39,
                         "pivot": {
                             "subtable_id": 2065,
                             "subtabletag_id": 32
@@ -148,7 +148,7 @@
                         "meta_value": "閩南語",
                         "parent_id": 5,
                         "isShow": 1,
-                        "rank": 55,
+                        "rank": 57,
                         "pivot": {
                             "subtable_id": 2065,
                             "subtabletag_id": 50
@@ -242,7 +242,7 @@
                 "titlealt": "淨土大經解演義",
                 "titlegbalt": "净土大经解演义",
                 "topspeech": 140,
-                "all_hits": 1202929,
+                "all_hits": 1221657,
                 "subtable_id": 2490,
                 "CategoryNew_id": 197,
                 "new_categories": [
@@ -284,7 +284,7 @@
                         "meta_value": "淨空老法師",
                         "parent_id": 2,
                         "isShow": 1,
-                        "rank": 22,
+                        "rank": 24,
                         "pivot": {
                             "subtable_id": 2490,
                             "subtabletag_id": 11
@@ -296,7 +296,7 @@
                         "meta_value": "2001~2010",
                         "parent_id": 1,
                         "isShow": 1,
-                        "rank": 17,
+                        "rank": 19,
                         "pivot": {
                             "subtable_id": 2490,
                             "subtabletag_id": 24
@@ -308,7 +308,7 @@
                         "meta_value": "2011",
                         "parent_id": 1,
                         "isShow": 1,
-                        "rank": 16,
+                        "rank": 18,
                         "pivot": {
                             "subtable_id": 2490,
                             "subtabletag_id": 25
@@ -320,7 +320,7 @@
                         "meta_value": "臺灣",
                         "parent_id": 3,
                         "isShow": 1,
-                        "rank": 37,
+                        "rank": 39,
                         "pivot": {
                             "subtable_id": 2490,
                             "subtabletag_id": 32
@@ -332,7 +332,7 @@
                         "meta_value": "香港",
                         "parent_id": 3,
                         "isShow": 1,
-                        "rank": 38,
+                        "rank": 40,
                         "pivot": {
                             "subtable_id": 2490,
                             "subtabletag_id": 33
@@ -344,7 +344,7 @@
                         "meta_value": "馬來西亞",
                         "parent_id": 3,
                         "isShow": 1,
-                        "rank": 40,
+                        "rank": 42,
                         "pivot": {
                             "subtable_id": 2490,
                             "subtabletag_id": 36
@@ -356,7 +356,7 @@
                         "meta_value": "日本",
                         "parent_id": 3,
                         "isShow": 1,
-                        "rank": 42,
+                        "rank": 44,
                         "pivot": {
                             "subtable_id": 2490,
                             "subtabletag_id": 38
@@ -368,7 +368,7 @@
                         "meta_value": "澳洲",
                         "parent_id": 3,
                         "isShow": 1,
-                        "rank": 43,
+                        "rank": 45,
                         "pivot": {
                             "subtable_id": 2490,
                             "subtabletag_id": 39
@@ -427,7 +427,7 @@
                 "titlealt": "二零一四淨土大經科註",
                 "titlegbalt": "二零一四净土大经科注",
                 "topspeech": 110,
-                "all_hits": 2119124,
+                "all_hits": 2151893,
                 "subtable_id": 3906,
                 "CategoryNew_id": 197,
                 "new_categories": [
@@ -469,7 +469,7 @@
                         "meta_value": "淨空老法師",
                         "parent_id": 2,
                         "isShow": 1,
-                        "rank": 22,
+                        "rank": 24,
                         "pivot": {
                             "subtable_id": 3906,
                             "subtabletag_id": 11
@@ -481,7 +481,7 @@
                         "meta_value": "2014",
                         "parent_id": 1,
                         "isShow": 1,
-                        "rank": 13,
+                        "rank": 15,
                         "pivot": {
                             "subtable_id": 3906,
                             "subtabletag_id": 28
@@ -493,7 +493,7 @@
                         "meta_value": "香港",
                         "parent_id": 3,
                         "isShow": 1,
-                        "rank": 38,
+                        "rank": 40,
                         "pivot": {
                             "subtable_id": 3906,
                             "subtabletag_id": 33
@@ -507,24 +507,24 @@
         "name": "悟道法師熱門講演",
         "data": [
             {
-                "id": 5030,
-                "menuid": "WD20-037",
-                "menuidparent": "WD20",
-                "menuidchild": 37,
+                "id": 5101,
+                "menuid": "52-584",
+                "menuidparent": "52",
+                "menuidchild": 584,
                 "voice": "",
-                "title": "每日論語",
-                "speechmaker": "悟道法師",
+                "title": "孟子研讀",
+                "speechmaker": "徐醒民老師",
                 "speechdate": "",
                 "speechplace": "",
                 "introduction": null,
-                "numbers": 534,
-                "numbers_manual": 3,
+                "numbers": 64,
+                "numbers_manual": 64,
                 "teachingbook": null,
                 "referencebook": null,
                 "hits": 0,
                 "netprogress": null,
-                "comments": "有聲書",
-                "txt": 1,
+                "comments": null,
+                "txt": 0,
                 "mp3": 1,
                 "wmv": 0,
                 "hiwmv": 0,
@@ -541,138 +541,67 @@
                 "vcd": 0,
                 "dvd": 0,
                 "hdtv": 0,
-                "logo": "images/WD20-037.jpg",
+                "logo": "images/52-584.jpg",
                 "image": 0,
-                "updatetime": "2024-08-21 16:58:02",
+                "updatetime": "2025-04-08 17:09:04",
                 "updateman": "",
                 "ispublic": 1,
                 "flag": 0,
-                "category_AMTB_ID": 96,
+                "category_AMTB_ID": 83,
                 "createtime": null,
-                "titlegb": "每日论语",
-                "titlegb_at": "2024-08-21 17:01:38",
+                "titlegb": "孟子研读",
+                "titlegb_at": "2025-04-08 17:16:59",
                 "voices": "",
                 "photography_unit": null,
                 "schedulepublic": null,
-                "titlealt": "每日論語",
-                "titlegbalt": "每日论语",
+                "titlealt": "孟子研讀",
+                "titlegbalt": "孟子研读",
                 "topspeech": 0,
-                "all_hits": 62034,
+                "all_hits": 18228,
                 "new_categories": [
                     {
-                        "AMTB_ID": 188,
+                        "AMTB_ID": 83,
                         "isShow": 1,
-                        "AMTB_NAME": "儒學",
-                        "postAt": "2021-02-05 20:34:03",
-                        "AMTB_PARENT_ID": 15,
-                        "level": 100,
+                        "AMTB_NAME": "徐醒民老師",
+                        "postAt": "2012-06-22 13:03:25",
+                        "AMTB_PARENT_ID": 3,
+                        "level": 126,
                         "amtborder": 0,
                         "logo": null,
                         "recommendedsubtableid": null,
                         "pivot": {
-                            "subtable_id": 5030,
-                            "CategoryNew_id": 188
+                            "subtable_id": 5101,
+                            "CategoryNew_id": 83
                         }
                     }
                 ],
                 "subtable_tags": [
                     {
-                        "id": 12,
+                        "id": 14,
                         "meta_comments": "",
-                        "meta_value": "悟道和尚",
+                        "meta_value": "徐醒民老師",
                         "parent_id": 2,
                         "isShow": 1,
-                        "rank": 23,
+                        "rank": 28,
                         "pivot": {
-                            "subtable_id": 5030,
-                            "subtabletag_id": 12
+                            "subtable_id": 5101,
+                            "subtabletag_id": 14
                         }
                     }
                 ]
             },
             {
-                "id": 6210,
-                "menuid": "68-001",
-                "menuidparent": "68",
-                "menuidchild": 1,
+                "id": 6265,
+                "menuid": "55-245",
+                "menuidparent": "55",
+                "menuidchild": 245,
                 "voice": "",
-                "title": "小沙彌",
-                "speechmaker": "-",
-                "speechdate": null,
-                "speechplace": null,
+                "title": "《大乘無量壽經白話解》學習分享",
+                "speechmaker": "成德法師",
+                "speechdate": "2023.1.7-3.28",
+                "speechplace": "澳洲悉尼、圖文巴、馬來西亞馬六甲",
                 "introduction": null,
-                "numbers": 880,
-                "numbers_manual": 720,
-                "teachingbook": null,
-                "referencebook": null,
-                "hits": 0,
-                "netprogress": null,
-                "comments": "華藏影音組製作",
-                "txt": 0,
-                "mp3": 0,
-                "wmv": 0,
-                "hiwmv": 0,
-                "mp4": 1,
-                "himp4": 1,
-                "stb": 0,
-                "rmvb": 0,
-                "flv": 0,
-                "avi": 0,
-                "m2p": 0,
-                "xml": 0,
-                "nlf": 0,
-                "tcf": 0,
-                "vcd": 0,
-                "dvd": 0,
-                "hdtv": 0,
-                "logo": "images/68-001.jpg",
-                "image": 0,
-                "updatetime": "2025-04-23 17:08:49",
-                "updateman": "",
-                "ispublic": 1,
-                "flag": 0,
-                "category_AMTB_ID": null,
-                "createtime": null,
-                "titlegb": "小沙弥",
-                "titlegb_at": "2025-04-23 17:16:46",
-                "voices": "",
-                "photography_unit": null,
-                "schedulepublic": null,
-                "titlealt": "小沙彌",
-                "titlegbalt": "小沙弥",
-                "topspeech": 0,
-                "all_hits": 50843,
-                "new_categories": [
-                    {
-                        "AMTB_ID": 129,
-                        "isShow": 1,
-                        "AMTB_NAME": "華藏短片",
-                        "postAt": "2013-09-05 14:36:47",
-                        "AMTB_PARENT_ID": 63,
-                        "level": 137,
-                        "amtborder": 0,
-                        "logo": null,
-                        "recommendedsubtableid": null,
-                        "pivot": {
-                            "subtable_id": 6210,
-                            "CategoryNew_id": 129
-                        }
-                    }
-                ],
-                "subtable_tags": []
-            },
-            {
-                "id": 4419,
-                "menuid": "WD19-025",
-                "menuidparent": "WD19",
-                "menuidchild": 25,
-                "voice": "",
-                "title": "安士全書",
-                "speechmaker": "悟道法師",
-                "speechdate": "2015.12.29",
-                "speechplace": "中國上海、澳洲淨宗學院",
-                "introduction": null,
-                "numbers": 78,
+                "numbers": 30,
                 "numbers_manual": 30,
                 "teachingbook": null,
                 "referencebook": null,
@@ -685,7 +614,7 @@
                 "hiwmv": 0,
                 "mp4": 1,
                 "himp4": 1,
-                "stb": 1,
+                "stb": 0,
                 "rmvb": 0,
                 "flv": 0,
                 "avi": 0,
@@ -696,92 +625,104 @@
                 "vcd": 0,
                 "dvd": 0,
                 "hdtv": 0,
-                "logo": "images/WD19-025.jpg",
+                "logo": "images/55-245.jpg",
                 "image": 0,
-                "updatetime": "2024-07-22 14:29:22",
+                "updatetime": "2025-04-22 14:51:32",
                 "updateman": "",
                 "ispublic": 1,
                 "flag": 0,
-                "category_AMTB_ID": 48,
+                "category_AMTB_ID": null,
                 "createtime": null,
-                "titlegb": "安士全书",
-                "titlegb_at": "2024-07-22 14:31:44",
+                "titlegb": "《大乘无量寿经白话解》学习分享",
+                "titlegb_at": "2025-04-22 15:01:42",
                 "voices": "",
                 "photography_unit": null,
                 "schedulepublic": null,
-                "titlealt": "安士全書",
-                "titlegbalt": "安士全书",
+                "titlealt": "《大乘無量壽經白話解》學習分享",
+                "titlegbalt": "《大乘无量寿经白话解》学习分享",
                 "topspeech": 0,
-                "all_hits": 17676,
+                "all_hits": 18076,
                 "new_categories": [
                     {
-                        "AMTB_ID": 48,
+                        "AMTB_ID": 84,
                         "isShow": 1,
-                        "AMTB_NAME": "因果教育",
-                        "postAt": "2012-06-20 15:19:06",
-                        "AMTB_PARENT_ID": 15,
-                        "level": 101,
+                        "AMTB_NAME": "成德法師-蔡禮旭老師",
+                        "postAt": "2012-06-22 13:03:25",
+                        "AMTB_PARENT_ID": 3,
+                        "level": 125,
                         "amtborder": 0,
                         "logo": null,
                         "recommendedsubtableid": null,
                         "pivot": {
-                            "subtable_id": 4419,
-                            "CategoryNew_id": 48
+                            "subtable_id": 6265,
+                            "CategoryNew_id": 84
                         }
                     }
                 ],
                 "subtable_tags": [
                     {
-                        "id": 12,
-                        "meta_comments": "",
-                        "meta_value": "悟道和尚",
+                        "id": 16,
+                        "meta_comments": null,
+                        "meta_value": "成德法師(蔡禮旭老師)",
                         "parent_id": 2,
                         "isShow": 1,
-                        "rank": 23,
+                        "rank": 26,
                         "pivot": {
-                            "subtable_id": 4419,
-                            "subtabletag_id": 12
+                            "subtable_id": 6265,
+                            "subtabletag_id": 16
                         }
                     },
                     {
-                        "id": 29,
+                        "id": 36,
                         "meta_comments": "",
-                        "meta_value": "2015",
-                        "parent_id": 1,
-                        "isShow": 1,
-                        "rank": 12,
-                        "pivot": {
-                            "subtable_id": 4419,
-                            "subtabletag_id": 29
-                        }
-                    },
-                    {
-                        "id": 43,
-                        "meta_comments": "",
-                        "meta_value": "大陸",
+                        "meta_value": "馬來西亞",
                         "parent_id": 3,
                         "isShow": 1,
-                        "rank": 47,
+                        "rank": 42,
                         "pivot": {
-                            "subtable_id": 4419,
-                            "subtabletag_id": 43
+                            "subtable_id": 6265,
+                            "subtabletag_id": 36
+                        }
+                    },
+                    {
+                        "id": 39,
+                        "meta_comments": "",
+                        "meta_value": "澳洲",
+                        "parent_id": 3,
+                        "isShow": 1,
+                        "rank": 45,
+                        "pivot": {
+                            "subtable_id": 6265,
+                            "subtabletag_id": 39
+                        }
+                    },
+                    {
+                        "id": 70,
+                        "meta_comments": null,
+                        "meta_value": "2023",
+                        "parent_id": 1,
+                        "isShow": 1,
+                        "rank": 6,
+                        "pivot": {
+                            "subtable_id": 6265,
+                            "subtabletag_id": 70
                         }
                     }
                 ]
             },
             {
-                "id": 2873,
-                "menuid": "56-107",
+                "id": 3549,
+                "menuid": "56-136",
                 "menuidparent": "56",
-                "menuidchild": 107,
+                "menuidchild": 136,
                 "voice": "",
-                "title": "印光大師十念法",
-                "speechmaker": "胡小林老師",
-                "speechdate": "2011.4.19-21",
-                "speechplace": "香港佛陀教育協會",
+                "title": "《喜送姐姐回家》系列記錄片",
+                "speechmaker": "劉素青居士、劉素雲老師",
+                "speechdate": "2012.11.17-21",
+                "speechplace": "中國黑龍江省哈爾濱市",
                 "introduction": null,
-                "numbers": 3,
-                "numbers_manual": 3,
+                "numbers": 9,
+                "numbers_manual": 9,
                 "teachingbook": null,
                 "referencebook": null,
                 "hits": 0,
@@ -804,37 +745,37 @@
                 "vcd": 0,
                 "dvd": 0,
                 "hdtv": 0,
-                "logo": "images/56-107.jpg",
+                "logo": "images/56-136.jpg",
                 "image": 0,
-                "updatetime": "2025-01-14 11:32:22",
+                "updatetime": "2025-02-08 14:50:53",
                 "updateman": "",
                 "ispublic": 1,
                 "flag": 0,
-                "category_AMTB_ID": 81,
+                "category_AMTB_ID": 80,
                 "createtime": null,
-                "titlegb": "印光大师十念法",
-                "titlegb_at": "2025-01-14 11:46:42",
+                "titlegb": "《喜送姐姐回家》系列记录片",
+                "titlegb_at": "2025-02-08 15:01:45",
                 "voices": "",
                 "photography_unit": null,
                 "schedulepublic": null,
-                "titlealt": "印光大師十念法",
-                "titlegbalt": "印光大师十念法",
+                "titlealt": "《喜送姐姐回家》系列記錄片",
+                "titlegbalt": "《喜送姐姐回家》系列记录片",
                 "topspeech": 0,
-                "all_hits": 16331,
+                "all_hits": 17096,
                 "new_categories": [
                     {
-                        "AMTB_ID": 81,
+                        "AMTB_ID": 80,
                         "isShow": 1,
-                        "AMTB_NAME": "胡小林老師",
-                        "postAt": "2012-06-22 13:03:02",
+                        "AMTB_NAME": "劉素雲老師",
+                        "postAt": "2012-06-22 13:02:53",
                         "AMTB_PARENT_ID": 187,
-                        "level": 131,
+                        "level": 132,
                         "amtborder": 0,
                         "logo": null,
                         "recommendedsubtableid": null,
                         "pivot": {
-                            "subtable_id": 2873,
-                            "CategoryNew_id": 81
+                            "subtable_id": 3549,
+                            "CategoryNew_id": 80
                         }
                     },
                     {
@@ -848,201 +789,46 @@
                         "logo": null,
                         "recommendedsubtableid": null,
                         "pivot": {
-                            "subtable_id": 2873,
+                            "subtable_id": 3549,
                             "CategoryNew_id": 187
                         }
                     }
                 ],
                 "subtable_tags": [
                     {
-                        "id": 18,
+                        "id": 15,
                         "meta_comments": "",
-                        "meta_value": "胡小林老師",
+                        "meta_value": "劉素雲老師",
                         "parent_id": 2,
                         "isShow": 1,
-                        "rank": 29,
+                        "rank": 32,
                         "pivot": {
-                            "subtable_id": 2873,
-                            "subtabletag_id": 18
+                            "subtable_id": 3549,
+                            "subtabletag_id": 15
                         }
                     },
                     {
-                        "id": 25,
+                        "id": 20,
                         "meta_comments": "",
-                        "meta_value": "2011",
+                        "meta_value": "其他講演者",
+                        "parent_id": 2,
+                        "isShow": 1,
+                        "rank": 33,
+                        "pivot": {
+                            "subtable_id": 3549,
+                            "subtabletag_id": 20
+                        }
+                    },
+                    {
+                        "id": 26,
+                        "meta_comments": "",
+                        "meta_value": "2012",
                         "parent_id": 1,
                         "isShow": 1,
-                        "rank": 16,
+                        "rank": 17,
                         "pivot": {
-                            "subtable_id": 2873,
-                            "subtabletag_id": 25
-                        }
-                    },
-                    {
-                        "id": 33,
-                        "meta_comments": "",
-                        "meta_value": "香港",
-                        "parent_id": 3,
-                        "isShow": 1,
-                        "rank": 38,
-                        "pivot": {
-                            "subtable_id": 2873,
-                            "subtabletag_id": 33
-                        }
-                    }
-                ]
-            },
-            {
-                "id": 5728,
-                "menuid": "WD14-011",
-                "menuidparent": "WD14",
-                "menuidchild": 11,
-                "voice": "",
-                "title": "地藏菩薩本願經",
-                "speechmaker": "悟道法師",
-                "speechdate": "2020.4.30",
-                "speechplace": "華藏淨宗學會",
-                "introduction": null,
-                "numbers": 59,
-                "numbers_manual": 59,
-                "teachingbook": null,
-                "referencebook": null,
-                "hits": 0,
-                "netprogress": null,
-                "comments": null,
-                "txt": 1,
-                "mp3": 1,
-                "wmv": 0,
-                "hiwmv": 0,
-                "mp4": 1,
-                "himp4": 1,
-                "stb": 0,
-                "rmvb": 0,
-                "flv": 0,
-                "avi": 0,
-                "m2p": 0,
-                "xml": 0,
-                "nlf": 0,
-                "tcf": 0,
-                "vcd": 0,
-                "dvd": 0,
-                "hdtv": 0,
-                "logo": "images/WD14-011.jpg",
-                "image": 0,
-                "updatetime": "2024-07-22 14:24:47",
-                "updateman": "",
-                "ispublic": 1,
-                "flag": 0,
-                "category_AMTB_ID": 47,
-                "createtime": null,
-                "titlegb": "地藏菩萨本愿经",
-                "titlegb_at": "2024-07-22 14:31:44",
-                "voices": "",
-                "photography_unit": "華藏影音組",
-                "schedulepublic": null,
-                "titlealt": "地藏菩薩本願經",
-                "titlegbalt": "地藏菩萨本愿经",
-                "topspeech": 0,
-                "all_hits": 16183,
-                "new_categories": [
-                    {
-                        "AMTB_ID": 47,
-                        "isShow": 1,
-                        "AMTB_NAME": "地藏經",
-                        "postAt": "2012-06-20 15:18:41",
-                        "AMTB_PARENT_ID": 15,
-                        "level": 98,
-                        "amtborder": 0,
-                        "logo": null,
-                        "recommendedsubtableid": null,
-                        "pivot": {
-                            "subtable_id": 5728,
-                            "CategoryNew_id": 47
-                        }
-                    }
-                ],
-                "subtable_tags": []
-            },
-            {
-                "id": 6169,
-                "menuid": "55-237",
-                "menuidparent": "55",
-                "menuidchild": 237,
-                "voice": "",
-                "title": "《勸發菩提心文講義》學習分享",
-                "speechmaker": "成德法師",
-                "speechdate": "2019.12.20",
-                "speechplace": "中國",
-                "introduction": null,
-                "numbers": 12,
-                "numbers_manual": 12,
-                "teachingbook": null,
-                "referencebook": null,
-                "hits": 0,
-                "netprogress": null,
-                "comments": null,
-                "txt": 1,
-                "mp3": 1,
-                "wmv": 0,
-                "hiwmv": 0,
-                "mp4": 1,
-                "himp4": 1,
-                "stb": 0,
-                "rmvb": 0,
-                "flv": 0,
-                "avi": 0,
-                "m2p": 0,
-                "xml": 0,
-                "nlf": 0,
-                "tcf": 0,
-                "vcd": 0,
-                "dvd": 0,
-                "hdtv": 0,
-                "logo": "images/55-237.jpg",
-                "image": 0,
-                "updatetime": "2025-03-05 16:57:58",
-                "updateman": "",
-                "ispublic": 1,
-                "flag": 0,
-                "category_AMTB_ID": null,
-                "createtime": null,
-                "titlegb": "《劝发菩提心文讲义》学习分享",
-                "titlegb_at": "2025-03-05 17:01:52",
-                "voices": "",
-                "photography_unit": null,
-                "schedulepublic": null,
-                "titlealt": "《勸發菩提心文講義》學習分享",
-                "titlegbalt": "《劝发菩提心文讲义》学习分享",
-                "topspeech": 0,
-                "all_hits": 13429,
-                "new_categories": [
-                    {
-                        "AMTB_ID": 84,
-                        "isShow": 1,
-                        "AMTB_NAME": "成德法師-蔡禮旭老師",
-                        "postAt": "2012-06-22 13:03:25",
-                        "AMTB_PARENT_ID": 3,
-                        "level": 125,
-                        "amtborder": 0,
-                        "logo": null,
-                        "recommendedsubtableid": null,
-                        "pivot": {
-                            "subtable_id": 6169,
-                            "CategoryNew_id": 84
-                        }
-                    }
-                ],
-                "subtable_tags": [
-                    {
-                        "id": 16,
-                        "meta_comments": null,
-                        "meta_value": "成德法師(蔡禮旭老師)",
-                        "parent_id": 2,
-                        "isShow": 1,
-                        "rank": 24,
-                        "pivot": {
-                            "subtable_id": 6169,
-                            "subtabletag_id": 16
+                            "subtable_id": 3549,
+                            "subtabletag_id": 26
                         }
                     },
                     {
@@ -1051,38 +837,26 @@
                         "meta_value": "大陸",
                         "parent_id": 3,
                         "isShow": 1,
-                        "rank": 47,
+                        "rank": 49,
                         "pivot": {
-                            "subtable_id": 6169,
+                            "subtable_id": 3549,
                             "subtabletag_id": 43
-                        }
-                    },
-                    {
-                        "id": 63,
-                        "meta_comments": "",
-                        "meta_value": "2019",
-                        "parent_id": 1,
-                        "isShow": 1,
-                        "rank": 8,
-                        "pivot": {
-                            "subtable_id": 6169,
-                            "subtabletag_id": 63
                         }
                     }
                 ]
             },
             {
-                "id": 6319,
-                "menuid": "68-007",
+                "id": 6430,
+                "menuid": "68-013",
                 "menuidparent": "68",
-                "menuidchild": 7,
+                "menuidchild": 13,
                 "voice": "",
-                "title": "菜根譚",
+                "title": "淨宗十三祖",
                 "speechmaker": "-",
                 "speechdate": null,
                 "speechplace": null,
                 "introduction": null,
-                "numbers": 100,
+                "numbers": 13,
                 "numbers_manual": 1,
                 "teachingbook": null,
                 "referencebook": null,
@@ -1106,23 +880,23 @@
                 "vcd": 0,
                 "dvd": 0,
                 "hdtv": 0,
-                "logo": "images/68-007.jpg",
+                "logo": "images/68-013-0001 (1).png",
                 "image": 0,
-                "updatetime": "2025-07-11 15:28:24",
+                "updatetime": "2026-05-28 15:07:18",
                 "updateman": "",
                 "ispublic": 1,
                 "flag": 0,
                 "category_AMTB_ID": null,
                 "createtime": null,
-                "titlegb": "菜根谭",
-                "titlegb_at": "2025-07-11 15:32:38",
+                "titlegb": "净宗十三祖",
+                "titlegb_at": "2026-05-28 15:17:40",
                 "voices": "",
                 "photography_unit": null,
                 "schedulepublic": null,
-                "titlealt": "菜根譚",
-                "titlegbalt": "菜根谭",
+                "titlealt": "淨宗十三祖",
+                "titlegbalt": "净宗十三祖",
                 "topspeech": 0,
-                "all_hits": 9934,
+                "all_hits": 13543,
                 "new_categories": [
                     {
                         "AMTB_ID": 129,
@@ -1135,57 +909,45 @@
                         "logo": null,
                         "recommendedsubtableid": null,
                         "pivot": {
-                            "subtable_id": 6319,
+                            "subtable_id": 6430,
                             "CategoryNew_id": 129
                         }
                     }
                 ],
                 "subtable_tags": [
                     {
-                        "id": 32,
-                        "meta_comments": "",
-                        "meta_value": "臺灣",
-                        "parent_id": 3,
-                        "isShow": 1,
-                        "rank": 37,
-                        "pivot": {
-                            "subtable_id": 6319,
-                            "subtabletag_id": 32
-                        }
-                    },
-                    {
-                        "id": 72,
+                        "id": 73,
                         "meta_comments": null,
-                        "meta_value": "2025",
+                        "meta_value": "2026",
                         "parent_id": 1,
                         "isShow": 1,
-                        "rank": 2,
+                        "rank": 3,
                         "pivot": {
-                            "subtable_id": 6319,
-                            "subtabletag_id": 72
+                            "subtable_id": 6430,
+                            "subtabletag_id": 73
                         }
                     }
                 ]
             },
             {
-                "id": 5785,
-                "menuid": "62-298",
-                "menuidparent": "62",
-                "menuidchild": 298,
+                "id": 5929,
+                "menuid": "55-217",
+                "menuidparent": "55",
+                "menuidchild": 217,
                 "voice": "",
-                "title": "念佛共修",
-                "speechmaker": "-",
-                "speechdate": null,
-                "speechplace": null,
+                "title": "一條龍師資培訓班",
+                "speechmaker": "成德法師",
+                "speechdate": "2021.9.3",
+                "speechplace": "台南極樂寺",
                 "introduction": null,
-                "numbers": 1,
-                "numbers_manual": 1,
+                "numbers": 175,
+                "numbers_manual": 126,
                 "teachingbook": null,
                 "referencebook": null,
                 "hits": 0,
                 "netprogress": null,
                 "comments": null,
-                "txt": 0,
+                "txt": 1,
                 "mp3": 1,
                 "wmv": 0,
                 "hiwmv": 0,
@@ -1202,37 +964,376 @@
                 "vcd": 0,
                 "dvd": 0,
                 "hdtv": 0,
-                "logo": "images/62-298.jpg",
+                "logo": "images/55-217.jpg",
                 "image": 0,
-                "updatetime": "2024-11-07 14:11:00",
+                "updatetime": "2025-03-05 16:42:17",
                 "updateman": "",
                 "ispublic": 1,
                 "flag": 0,
-                "category_AMTB_ID": 90,
+                "category_AMTB_ID": null,
                 "createtime": null,
-                "titlegb": "念佛共修",
-                "titlegb_at": "2024-11-07 14:16:50",
+                "titlegb": "一条龙师资培训班",
+                "titlegb_at": "2025-03-05 16:46:45",
                 "voices": "",
-                "photography_unit": "華藏影音組剪接製作",
+                "photography_unit": null,
                 "schedulepublic": null,
-                "titlealt": "念佛共修",
-                "titlegbalt": "念佛共修",
+                "titlealt": "一條龍師資培訓班",
+                "titlegbalt": "一条龙师资培训班",
                 "topspeech": 0,
-                "all_hits": 9088,
+                "all_hits": 9067,
                 "new_categories": [
                     {
-                        "AMTB_ID": 90,
+                        "AMTB_ID": 84,
                         "isShow": 1,
-                        "AMTB_NAME": "念佛",
-                        "postAt": "2012-06-24 20:58:43",
-                        "AMTB_PARENT_ID": 60,
-                        "level": 115,
+                        "AMTB_NAME": "成德法師-蔡禮旭老師",
+                        "postAt": "2012-06-22 13:03:25",
+                        "AMTB_PARENT_ID": 3,
+                        "level": 125,
                         "amtborder": 0,
                         "logo": null,
                         "recommendedsubtableid": null,
                         "pivot": {
-                            "subtable_id": 5785,
-                            "CategoryNew_id": 90
+                            "subtable_id": 5929,
+                            "CategoryNew_id": 84
+                        }
+                    },
+                    {
+                        "AMTB_ID": 198,
+                        "isShow": 1,
+                        "AMTB_NAME": "延伸學習",
+                        "postAt": "2026-02-11 15:00:46",
+                        "AMTB_PARENT_ID": 195,
+                        "level": 0,
+                        "amtborder": 0,
+                        "logo": null,
+                        "recommendedsubtableid": null,
+                        "pivot": {
+                            "subtable_id": 5929,
+                            "CategoryNew_id": 198
+                        }
+                    }
+                ],
+                "subtable_tags": [
+                    {
+                        "id": 16,
+                        "meta_comments": null,
+                        "meta_value": "成德法師(蔡禮旭老師)",
+                        "parent_id": 2,
+                        "isShow": 1,
+                        "rank": 26,
+                        "pivot": {
+                            "subtable_id": 5929,
+                            "subtabletag_id": 16
+                        }
+                    },
+                    {
+                        "id": 32,
+                        "meta_comments": "",
+                        "meta_value": "臺灣",
+                        "parent_id": 3,
+                        "isShow": 1,
+                        "rank": 39,
+                        "pivot": {
+                            "subtable_id": 5929,
+                            "subtabletag_id": 32
+                        }
+                    },
+                    {
+                        "id": 68,
+                        "meta_comments": null,
+                        "meta_value": "2021",
+                        "parent_id": 1,
+                        "isShow": 1,
+                        "rank": 8,
+                        "pivot": {
+                            "subtable_id": 5929,
+                            "subtabletag_id": 68
+                        }
+                    }
+                ]
+            },
+            {
+                "id": 5897,
+                "menuid": "WD13-005",
+                "menuidparent": "WD13",
+                "menuidchild": 5,
+                "voice": "",
+                "title": "淨宗同學修行守則",
+                "speechmaker": "悟道法師",
+                "speechdate": "2021.5.22",
+                "speechplace": "台灣台北靈巖山寺雙溪小築",
+                "introduction": null,
+                "numbers": 82,
+                "numbers_manual": 1,
+                "teachingbook": null,
+                "referencebook": null,
+                "hits": 0,
+                "netprogress": null,
+                "comments": "續講中",
+                "txt": 1,
+                "mp3": 1,
+                "wmv": 0,
+                "hiwmv": 0,
+                "mp4": 1,
+                "himp4": 1,
+                "stb": 1,
+                "rmvb": 0,
+                "flv": 0,
+                "avi": 0,
+                "m2p": 0,
+                "xml": 0,
+                "nlf": 0,
+                "tcf": 0,
+                "vcd": 0,
+                "dvd": 0,
+                "hdtv": 0,
+                "logo": "images/WD13-005.jpg",
+                "image": 0,
+                "updatetime": "2024-09-09 15:15:58",
+                "updateman": "",
+                "ispublic": 1,
+                "flag": 0,
+                "category_AMTB_ID": null,
+                "createtime": null,
+                "titlegb": "净宗同学修行守则",
+                "titlegb_at": "2024-09-09 15:16:43",
+                "voices": "",
+                "photography_unit": "華藏影音組",
+                "schedulepublic": null,
+                "titlealt": "淨宗同學修行守則",
+                "titlegbalt": "净宗同学修行守则",
+                "topspeech": 0,
+                "all_hits": 6937,
+                "new_categories": [
+                    {
+                        "AMTB_ID": 49,
+                        "isShow": 1,
+                        "AMTB_NAME": "開示講話",
+                        "postAt": "2012-06-20 15:19:22",
+                        "AMTB_PARENT_ID": 17,
+                        "level": 90,
+                        "amtborder": 0,
+                        "logo": null,
+                        "recommendedsubtableid": null,
+                        "pivot": {
+                            "subtable_id": 5897,
+                            "CategoryNew_id": 49
+                        }
+                    }
+                ],
+                "subtable_tags": [
+                    {
+                        "id": 12,
+                        "meta_comments": "",
+                        "meta_value": "悟道和尚",
+                        "parent_id": 2,
+                        "isShow": 1,
+                        "rank": 25,
+                        "pivot": {
+                            "subtable_id": 5897,
+                            "subtabletag_id": 12
+                        }
+                    },
+                    {
+                        "id": 32,
+                        "meta_comments": "",
+                        "meta_value": "臺灣",
+                        "parent_id": 3,
+                        "isShow": 1,
+                        "rank": 39,
+                        "pivot": {
+                            "subtable_id": 5897,
+                            "subtabletag_id": 32
+                        }
+                    },
+                    {
+                        "id": 68,
+                        "meta_comments": null,
+                        "meta_value": "2021",
+                        "parent_id": 1,
+                        "isShow": 1,
+                        "rank": 8,
+                        "pivot": {
+                            "subtable_id": 5897,
+                            "subtabletag_id": 68
+                        }
+                    }
+                ]
+            },
+            {
+                "id": 5903,
+                "menuid": "55-197",
+                "menuidparent": "55",
+                "menuidchild": 197,
+                "voice": "",
+                "title": "德行基礎",
+                "speechmaker": "成德法師",
+                "speechdate": "2017.7.26",
+                "speechplace": "台南極樂寺",
+                "introduction": null,
+                "numbers": 26,
+                "numbers_manual": 26,
+                "teachingbook": null,
+                "referencebook": null,
+                "hits": 0,
+                "netprogress": null,
+                "comments": null,
+                "txt": 1,
+                "mp3": 1,
+                "wmv": 0,
+                "hiwmv": 0,
+                "mp4": 1,
+                "himp4": 1,
+                "stb": 0,
+                "rmvb": 0,
+                "flv": 0,
+                "avi": 0,
+                "m2p": 0,
+                "xml": 0,
+                "nlf": 0,
+                "tcf": 0,
+                "vcd": 0,
+                "dvd": 0,
+                "hdtv": 0,
+                "logo": "images/55-197.jpg",
+                "image": 0,
+                "updatetime": "2025-03-05 17:28:59",
+                "updateman": "",
+                "ispublic": 1,
+                "flag": 0,
+                "category_AMTB_ID": null,
+                "createtime": null,
+                "titlegb": "德行基础",
+                "titlegb_at": "2025-03-05 17:31:47",
+                "voices": "",
+                "photography_unit": null,
+                "schedulepublic": null,
+                "titlealt": "德行基礎",
+                "titlegbalt": "德行基础",
+                "topspeech": 0,
+                "all_hits": 6680,
+                "new_categories": [
+                    {
+                        "AMTB_ID": 84,
+                        "isShow": 1,
+                        "AMTB_NAME": "成德法師-蔡禮旭老師",
+                        "postAt": "2012-06-22 13:03:25",
+                        "AMTB_PARENT_ID": 3,
+                        "level": 125,
+                        "amtborder": 0,
+                        "logo": null,
+                        "recommendedsubtableid": null,
+                        "pivot": {
+                            "subtable_id": 5903,
+                            "CategoryNew_id": 84
+                        }
+                    }
+                ],
+                "subtable_tags": [
+                    {
+                        "id": 16,
+                        "meta_comments": null,
+                        "meta_value": "成德法師(蔡禮旭老師)",
+                        "parent_id": 2,
+                        "isShow": 1,
+                        "rank": 26,
+                        "pivot": {
+                            "subtable_id": 5903,
+                            "subtabletag_id": 16
+                        }
+                    },
+                    {
+                        "id": 31,
+                        "meta_comments": "",
+                        "meta_value": "2017",
+                        "parent_id": 1,
+                        "isShow": 1,
+                        "rank": 12,
+                        "pivot": {
+                            "subtable_id": 5903,
+                            "subtabletag_id": 31
+                        }
+                    },
+                    {
+                        "id": 32,
+                        "meta_comments": "",
+                        "meta_value": "臺灣",
+                        "parent_id": 3,
+                        "isShow": 1,
+                        "rank": 39,
+                        "pivot": {
+                            "subtable_id": 5903,
+                            "subtabletag_id": 32
+                        }
+                    }
+                ]
+            },
+            {
+                "id": 5131,
+                "menuid": "60-014",
+                "menuidparent": "60",
+                "menuidchild": 14,
+                "voice": "",
+                "title": "恩師 上淨下空老和尚弘法六十周年暨華藏淨宗學會成立三十周年慶祝活動",
+                "speechmaker": "-",
+                "speechdate": "2019.5.29-31",
+                "speechplace": "台灣張榮發基金會國際會議中心",
+                "introduction": null,
+                "numbers": 18,
+                "numbers_manual": 20,
+                "teachingbook": null,
+                "referencebook": null,
+                "hits": 0,
+                "netprogress": null,
+                "comments": null,
+                "txt": 1,
+                "mp3": 1,
+                "wmv": 0,
+                "hiwmv": 0,
+                "mp4": 1,
+                "himp4": 1,
+                "stb": 0,
+                "rmvb": 0,
+                "flv": 0,
+                "avi": 0,
+                "m2p": 0,
+                "xml": 0,
+                "nlf": 0,
+                "tcf": 0,
+                "vcd": 0,
+                "dvd": 0,
+                "hdtv": 0,
+                "logo": "images/60-014.jpg",
+                "image": 0,
+                "updatetime": "2024-10-04 15:46:05",
+                "updateman": "",
+                "ispublic": 1,
+                "flag": 0,
+                "category_AMTB_ID": 88,
+                "createtime": null,
+                "titlegb": "恩师 上净下空老和尚弘法六十周年暨华藏净宗学会成立三十周年庆祝活动",
+                "titlegb_at": "2024-10-04 15:47:21",
+                "voices": "",
+                "photography_unit": "華藏影音組",
+                "schedulepublic": null,
+                "titlealt": "恩師 上淨下空老和尚弘法六十周年暨華藏淨宗學會成立三十周年慶祝活動",
+                "titlegbalt": "恩师 上净下空老和尚弘法六十周年暨华藏净宗学会成立三十周年庆祝活动",
+                "topspeech": 0,
+                "all_hits": 6144,
+                "new_categories": [
+                    {
+                        "AMTB_ID": 184,
+                        "isShow": 1,
+                        "AMTB_NAME": "活動紀實",
+                        "postAt": "2021-02-04 17:58:52",
+                        "AMTB_PARENT_ID": 62,
+                        "level": 120,
+                        "amtborder": 0,
+                        "logo": null,
+                        "recommendedsubtableid": null,
+                        "pivot": {
+                            "subtable_id": 5131,
+                            "CategoryNew_id": 184
                         }
                     }
                 ],
@@ -1243,10 +1344,22 @@
                         "meta_value": "臺灣",
                         "parent_id": 3,
                         "isShow": 1,
-                        "rank": 37,
+                        "rank": 39,
                         "pivot": {
-                            "subtable_id": 5785,
+                            "subtable_id": 5131,
                             "subtabletag_id": 32
+                        }
+                    },
+                    {
+                        "id": 63,
+                        "meta_comments": "",
+                        "meta_value": "2019",
+                        "parent_id": 1,
+                        "isShow": 1,
+                        "rank": 10,
+                        "pivot": {
+                            "subtable_id": 5131,
+                            "subtabletag_id": 63
                         }
                     }
                 ]
@@ -1307,7 +1420,7 @@
                 "titlealt": "淨土大經解演義",
                 "titlegbalt": "净土大经解演义",
                 "topspeech": 140,
-                "all_hits": 1202929,
+                "all_hits": 1221657,
                 "subtable_id": 2490,
                 "CategoryNew_id": 197,
                 "new_categories": [
@@ -1349,7 +1462,7 @@
                         "meta_value": "淨空老法師",
                         "parent_id": 2,
                         "isShow": 1,
-                        "rank": 22,
+                        "rank": 24,
                         "pivot": {
                             "subtable_id": 2490,
                             "subtabletag_id": 11
@@ -1361,7 +1474,7 @@
                         "meta_value": "2001~2010",
                         "parent_id": 1,
                         "isShow": 1,
-                        "rank": 17,
+                        "rank": 19,
                         "pivot": {
                             "subtable_id": 2490,
                             "subtabletag_id": 24
@@ -1373,7 +1486,7 @@
                         "meta_value": "2011",
                         "parent_id": 1,
                         "isShow": 1,
-                        "rank": 16,
+                        "rank": 18,
                         "pivot": {
                             "subtable_id": 2490,
                             "subtabletag_id": 25
@@ -1385,7 +1498,7 @@
                         "meta_value": "臺灣",
                         "parent_id": 3,
                         "isShow": 1,
-                        "rank": 37,
+                        "rank": 39,
                         "pivot": {
                             "subtable_id": 2490,
                             "subtabletag_id": 32
@@ -1397,7 +1510,7 @@
                         "meta_value": "香港",
                         "parent_id": 3,
                         "isShow": 1,
-                        "rank": 38,
+                        "rank": 40,
                         "pivot": {
                             "subtable_id": 2490,
                             "subtabletag_id": 33
@@ -1409,7 +1522,7 @@
                         "meta_value": "馬來西亞",
                         "parent_id": 3,
                         "isShow": 1,
-                        "rank": 40,
+                        "rank": 42,
                         "pivot": {
                             "subtable_id": 2490,
                             "subtabletag_id": 36
@@ -1421,7 +1534,7 @@
                         "meta_value": "日本",
                         "parent_id": 3,
                         "isShow": 1,
-                        "rank": 42,
+                        "rank": 44,
                         "pivot": {
                             "subtable_id": 2490,
                             "subtabletag_id": 38
@@ -1433,7 +1546,7 @@
                         "meta_value": "澳洲",
                         "parent_id": 3,
                         "isShow": 1,
-                        "rank": 43,
+                        "rank": 45,
                         "pivot": {
                             "subtable_id": 2490,
                             "subtabletag_id": 39
@@ -1492,7 +1605,7 @@
                 "titlealt": "二零一四淨土大經科註",
                 "titlegbalt": "二零一四净土大经科注",
                 "topspeech": 110,
-                "all_hits": 2119124,
+                "all_hits": 2151893,
                 "subtable_id": 3906,
                 "CategoryNew_id": 197,
                 "new_categories": [
@@ -1534,7 +1647,7 @@
                         "meta_value": "淨空老法師",
                         "parent_id": 2,
                         "isShow": 1,
-                        "rank": 22,
+                        "rank": 24,
                         "pivot": {
                             "subtable_id": 3906,
                             "subtabletag_id": 11
@@ -1546,7 +1659,7 @@
                         "meta_value": "2014",
                         "parent_id": 1,
                         "isShow": 1,
-                        "rank": 13,
+                        "rank": 15,
                         "pivot": {
                             "subtable_id": 3906,
                             "subtabletag_id": 28
@@ -1558,7 +1671,7 @@
                         "meta_value": "香港",
                         "parent_id": 3,
                         "isShow": 1,
-                        "rank": 38,
+                        "rank": 40,
                         "pivot": {
                             "subtable_id": 3906,
                             "subtabletag_id": 33
@@ -1570,124 +1683,124 @@
     },
     "recentspeech": [
         {
-            "id": 408246,
+            "id": 408419,
             "itemidparent": "68",
             "itemidchild": 9,
-            "num": 352,
-            "numdesc": "第352集",
+            "num": 361,
+            "numdesc": "第361集",
             "voice": "",
             "menuid": "68-009",
-            "itemid": "68-009-0352",
+            "itemid": "68-009-0361",
             "title": "淨空法師嘉言錄",
             "itemdate": "",
             "speechplace": null,
             "speechmaker": "-",
-            "poster": "poster/68/68-009/68-009-0352.png"
+            "poster": "poster/68/68-009/68-009-0361.png"
         },
         {
-            "id": 408241,
-            "itemidparent": "WD32",
-            "itemidchild": 7,
-            "num": 593,
-            "numdesc": "第593集",
-            "voice": "",
-            "menuid": "WD32-007",
-            "itemid": "WD32-007-0593",
-            "title": "悟道法師晨間講話",
-            "itemdate": "2026/11/27",
-            "speechplace": "華藏淨宗學會",
-            "speechmaker": "悟道和尚",
-            "poster": "poster/WD32/WD32-007/WD32-007-0593.jpg"
-        },
-        {
-            "id": 408238,
-            "itemidparent": "WD20",
-            "itemidchild": 64,
-            "num": 826,
-            "numdesc": "第826集",
-            "voice": "",
-            "menuid": "WD20-064",
-            "itemid": "WD20-064-0826",
-            "title": "群書治要360 講記",
-            "itemdate": "2026/12/01",
-            "speechplace": "華藏淨宗學會",
-            "speechmaker": "悟道法師",
-            "poster": "poster/WD20/WD20-064/WD20-064-0826.jpg"
-        },
-        {
-            "id": 408229,
-            "itemidparent": "61",
-            "itemidchild": 278,
-            "num": 1,
-            "numdesc": "第1集",
-            "voice": "",
-            "menuid": "61-278",
-            "itemid": "61-278-0001",
-            "title": "西方之路",
-            "itemdate": "",
-            "speechplace": null,
-            "speechmaker": "-",
-            "poster": "poster/61/61-278/61-278-0001.png"
-        },
-        {
-            "id": 408228,
+            "id": 408405,
             "itemidparent": "68",
             "itemidchild": 3,
-            "num": 9,
-            "numdesc": "第9集",
+            "num": 11,
+            "numdesc": "第11集",
             "voice": "",
             "menuid": "68-003",
-            "itemid": "68-003-0009",
+            "itemid": "68-003-0011",
             "title": "無量壽經三次宣講精華",
             "itemdate": "",
             "speechplace": null,
             "speechmaker": "-",
-            "poster": "poster/68/68-003/68-003-0009.jpg"
+            "poster": "poster/68/68-003/68-003-0011.jpg"
         },
         {
-            "id": 408223,
+            "id": 408403,
+            "itemidparent": "WD20",
+            "itemidchild": 64,
+            "num": 839,
+            "numdesc": "第839集",
+            "voice": "",
+            "menuid": "WD20-064",
+            "itemid": "WD20-064-0839",
+            "title": "群書治要360 講記",
+            "itemdate": "2026/12/14",
+            "speechplace": "華藏淨宗學會",
+            "speechmaker": "悟道法師",
+            "poster": "poster/WD20/WD20-064/WD20-064-0839.jpg"
+        },
+        {
+            "id": 408400,
             "itemidparent": "WD19",
             "itemidchild": 36,
-            "num": 112,
-            "numdesc": "第112集",
+            "num": 114,
+            "numdesc": "第114集",
             "voice": "",
             "menuid": "WD19-036",
-            "itemid": "WD19-036-0112",
+            "itemid": "WD19-036-0114",
             "title": "佛說十善業道經講記節要",
-            "itemdate": "2026/10/01",
+            "itemdate": "2026/10/14",
             "speechplace": "澳洲淨宗學院",
             "speechmaker": "悟道法師",
-            "poster": "poster/WD19/WD19-036/WD19-036-0112.jpg"
+            "poster": "poster/WD19/WD19-036/WD19-036-0114.jpg"
         },
         {
-            "id": 408222,
+            "id": 408399,
             "itemidparent": "68",
             "itemidchild": 12,
-            "num": 33,
-            "numdesc": "第33集",
+            "num": 36,
+            "numdesc": "第36集",
             "voice": "",
             "menuid": "68-012",
-            "itemid": "68-012-0033",
+            "itemid": "68-012-0036",
             "title": "現代因果報應錄",
             "itemdate": "",
             "speechplace": null,
             "speechmaker": "-",
-            "poster": "poster/68/68-012/68-012-0033.jpg"
+            "poster": "poster/68/68-012/68-012-0036.jpg"
         },
         {
-            "id": 408218,
+            "id": 408394,
             "itemidparent": "68",
             "itemidchild": 11,
-            "num": 19,
-            "numdesc": "第19集",
+            "num": 17,
+            "numdesc": "第17集",
             "voice": "",
             "menuid": "68-011",
-            "itemid": "68-011-0019",
+            "itemid": "68-011-0017",
             "title": "紀文達公筆記摘要",
             "itemdate": "",
             "speechplace": null,
             "speechmaker": "-",
-            "poster": "poster/68/68-011/68-011-0019.jpg"
+            "poster": "poster/68/68-011/68-011-0017.jpg"
+        },
+        {
+            "id": 408393,
+            "itemidparent": "68",
+            "itemidchild": 5,
+            "num": 6,
+            "numdesc": "第6集",
+            "voice": "",
+            "menuid": "68-005",
+            "itemid": "68-005-0006",
+            "title": "二十四孝動畫",
+            "itemdate": "",
+            "speechplace": null,
+            "speechmaker": "-",
+            "poster": "poster/68/68-005/68-005-0006.png"
+        },
+        {
+            "id": 408369,
+            "itemidparent": "68",
+            "itemidchild": 7,
+            "num": 75,
+            "numdesc": "第75集",
+            "voice": "",
+            "menuid": "68-007",
+            "itemid": "68-007-0075",
+            "title": "菜根譚",
+            "itemdate": "",
+            "speechplace": null,
+            "speechmaker": "-",
+            "poster": "poster/68/68-007/68-007-0075.jpg"
         }
     ],
     "ftpstatement": "<span style=\"font-size: 17px;font-weight: bold;\">從FTP站台下載影音檔案:</span><br>建議您用<a href=\"https://filezilla-project.org/download.php?type=client\" target=\"_blank\">filezilla</a>軟件下載，不需帳號密碼。請網站查找影音編號，再選擇底下FTP主機，選擇MP3音頻或MP4視頻目錄，再依編號找到相應目錄下的檔案進行下載。（原大陸主機租約到期，2026/2/26起不再提供服務）\r\n<br>台北 ftp://ftp1.amtb.tw/\r\n<br>德國 ftp://ftp.amtb.de/\r\n<br>香港 ftp://hk1.amtb.de/\r\n<br><br>【聲明啟事】<br>淨空老法師所有一切講演著述，暨四眾同修打字、校對、整理，公開授權大眾流通及下載閱讀。不得擅自加註版權所有，任意增減內容，非法牟利，侵害公眾權益及原著本意。<br>"
