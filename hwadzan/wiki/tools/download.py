@@ -35,7 +35,8 @@ VERIFIED_LAST_EPISODE = {'WD20-064': 800, 'WD29-003': 784, 'WD29-006': 210, 'WD1
 # 68-003/0010-0100: alert stubs, probed 2026-12-01 (only 0001-0009 real).
 # WD15-008/0143: alert stub, probed 2026-12-01.
 # WD19-036/0121, WD32-072/0221: alert stubs, probed 2026-12-14.
-SKIP_EPISODES = {'55-217': {72}, 'WD03-004': {1}, '62-348': {2, 3, 4}, 'WD29-006': {163}, 'WD19-036': {113, 114, 115, 116, 120, 121}, 'WD15-008': {143}, '68-003': set(range(10, 101)), 'WD32-072': {221}}
+# WD15-008/0144-0145, WD19-036/0122: alert stubs, probed 2026-12-28.
+SKIP_EPISODES = {'55-217': {72}, 'WD03-004': {1}, '62-348': {2, 3, 4}, 'WD29-006': {163}, 'WD19-036': {113, 114, 115, 116, 120, 121, 122}, 'WD15-008': {143, 144, 145}, '68-003': set(range(10, 101)), 'WD32-072': {221}}
 
 # Series the upstream catalog moved to a new topic (Nov 2026 catalog) —
 # the wiki keeps the original folder because the source pages, topic
